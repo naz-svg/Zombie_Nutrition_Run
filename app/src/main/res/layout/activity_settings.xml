@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/main_menu_bg"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SETTINGS"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnSelectCharacter"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="SELECT CHARACTER"
+        android:background="@drawable/button_primary"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnSelectSurvivor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="SELECT SURVIVOR"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/button_secondary"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnAddSurvivor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="ADD SURVIVOR"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/button_secondary"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="BACK"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/button_orange"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+</LinearLayout>

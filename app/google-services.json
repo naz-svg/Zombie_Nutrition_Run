@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "970483389217",
+    "firebase_url": "https://zombienutritionrun-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "zombienutritionrun",
+    "storage_bucket": "zombienutritionrun.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970483389217:android:1f820fb9743fb7d84da460",
+        "android_client_info": {
+          "package_name": "com.example.zombienutritionrun"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH9mySX9wHdbI0lepTEs5KqO5K7H46hpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

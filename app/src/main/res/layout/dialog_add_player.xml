@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="22dp"
+    android:background="@drawable/dialog_background">
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="WELCOME SURVIVOR"
+        android:textColor="#FF5722"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <!-- DESCRIPTION BOX -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Please create your survivor name to continue"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"
+        android:background="#222222"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- INPUT -->
+    <EditText
+        android:id="@+id/edtPlayerName"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Enter survivor name"
+        android:gravity="center"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- CREATE BUTTON -->
+    <Button
+        android:id="@+id/btnCreatePlayer"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="ADD NEW SURVIVOR"
+        android:background="@drawable/button_primary"
+        android:textColor="#FFFFFF"/>
+
+    <!-- CANCEL BUTTON -->
+    <Button
+        android:id="@+id/btnCancelPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="10dp"
+        android:text="CANCEL"
+        android:background="@drawable/button_secondary"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
